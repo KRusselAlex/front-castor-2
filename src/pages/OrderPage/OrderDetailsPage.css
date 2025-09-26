@@ -1,0 +1,69 @@
+/* Styles d'impression pour la page de détails de commande */
+@media print {
+  /* Masquer les éléments non nécessaires à l'impression */
+  button,
+  .print-hide {
+    display: none !important;
+  }
+
+  /* Ajuster les couleurs pour l'impression */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Supprimer les ombres et bordures */
+  .bg-white,
+  .bg-gray-50,
+  .bg-gray-100 {
+    background: white !important;
+    border: 1px solid #ddd !important;
+  }
+
+  /* Ajuster les marges et espacements */
+  .container {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Optimiser la mise en page pour l'impression */
+  .grid {
+    display: block !important;
+  }
+
+  .lg\\:col-span-2 {
+    width: 100% !important;
+    margin-bottom: 20px !important;
+  }
+
+  /* Ajuster les tailles de police */
+  h1 {
+    font-size: 24px !important;
+  }
+
+  h2 {
+    font-size: 20px !important;
+  }
+
+  h3 {
+    font-size: 18px !important;
+  }
+
+  /* Optimiser les tableaux pour l'impression */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  th, td {
+    border: 1px solid #ddd !important;
+    padding: 8px !important;
+  }
+
+  /* Masquer les éléments de navigation */
+  nav,
+  .navigation {
+    display: none !important;
+  }
+}

@@ -1,0 +1,22 @@
+.product-image-container {
+    position: relative;
+    overflow: hidden; /* Ensure the image stays inside its container */
+    width: 100%;
+
+    height: 100%;
+}
+
+
+.custom-zoom{
+    /* width: 100%; */
+    height: 600px;
+}
+.product-image {
+    width: 100%;
+    transition: transform 0.2s ease-out; /* Smooth zoom transition */
+}
+
+.product-image-container:hover .product-image {
+    transform: scale(1.2); /* Zoom the image */
+    cursor: crosshair; /* Change cursor to crosshair */
+}
